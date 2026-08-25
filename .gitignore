@@ -1,0 +1,10 @@
+# Outputs
+qc_output/
+plots/
+*.h5
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/

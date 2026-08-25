@@ -21,8 +21,8 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 
 # ============================== CONFIG ====================================
 # Point BASE at a BIDS dataset root (folder containing sub-*/). Example:
-#   BASE = r"F:\EEG多模态数据收集\EEG\ds003887"
-BASE = r"F:\EEG多模态数据收集\EEG\ds003887"
+#   BASE = "/data/ds003887"
+BASE = r"/path/to/dataset"
 
 # Task tag used to locate the .vhdr file: {subject}_task-{TASK}_eeg.vhdr
 TASK = "movement"

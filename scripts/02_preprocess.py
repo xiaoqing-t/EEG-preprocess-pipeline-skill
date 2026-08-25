@@ -20,7 +20,7 @@ import matplotlib.pyplot as plt
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 
 # ============================== CONFIG ====================================
-BASE = r"F:\EEG多模态数据收集\EEG\ds003887"
+BASE = r"/path/to/dataset"
 
 TASK = "movement"
 

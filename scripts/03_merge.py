@@ -11,7 +11,7 @@ import glob
 import h5py
 
 # ============================== CONFIG ====================================
-BASE = r"F:\EEG多模态数据收集\EEG\ds003887"
+BASE = r"/path/to/dataset"
 
 # Output name pattern: {BASE}/{NAME_PREFIX}{n_ch}ch.h5
 NAME_PREFIX = "ds003887"
